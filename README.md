@@ -1,5 +1,4 @@
-# -mer-Faruk-Alanyal-
-CyberOFA Studios Kurucu Ortağı ve Mobil Uygulama Geliştiricisi
+
 ## Merhaba, ben Ömer Faruk Alanyalı 👋
 
 Akdeniz Üniversitesi Elektronik Haberleşme Teknolojisi bölümünde son sınıf öğrencisiyim. Mobil uygulama geliştirme, elektronik ve yapay zekâ destekli yazılım geliştirme alanlarıyla ilgileniyorum.
